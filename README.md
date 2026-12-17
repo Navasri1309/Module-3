@@ -90,7 +90,7 @@ n = int(input("Enter the index to remove: "))
 print("Modified string:", remove(string, n))
 ```
 ## Output
-<img width="1015" height="165" alt="image" src="https://github.com/user-attachments/assets/9290e115-44a0-4b44-97d1-a951e5637d70" />
+<img width="500" height="190" alt="image" src="https://github.com/user-attachments/assets/de98b00b-e61f-48ed-a3c8-8a2b16dc53ae" />
 
 ## Result
 The program successfully takes a string and an index number from the user, removes the character at the specified index, and prints the modified string without that character.
